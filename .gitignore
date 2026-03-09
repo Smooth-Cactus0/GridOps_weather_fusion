@@ -1,0 +1,13 @@
+﻿__pycache__/
+.pytest_cache/
+.venv/
+.jupyter/
+.jupyter_runtime/
+*.pyc
+*.pyo
+*.pyd
+*.parquet
+artifacts/
+raw/
+reports/
+.ipynb_checkpoints/

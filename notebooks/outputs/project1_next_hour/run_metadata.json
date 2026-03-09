@@ -1,0 +1,37 @@
+{
+  "project": "project1_next_hour_forecasting",
+  "balancing_authority": "CISO",
+  "train_rows": 43578,
+  "validation_rows": 8531,
+  "test_rows": 8711,
+  "feature_count": 22,
+  "features": [
+    "demand_forecast_mw",
+    "net_generation_mw",
+    "interchange_mw",
+    "temperature_2m_c",
+    "relative_humidity_pct",
+    "wind_speed_10m_ms",
+    "surface_solar_irradiance_wm2",
+    "precipitation_mm",
+    "demand_lag_1",
+    "demand_lag_2",
+    "demand_lag_3",
+    "demand_lag_24",
+    "demand_lag_168",
+    "demand_roll_mean_24",
+    "demand_roll_std_24",
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "model": "RidgePipeline",
+  "model_params": {
+    "ridge_alpha": 2.0,
+    "uses_standard_scaler": true
+  }
+}

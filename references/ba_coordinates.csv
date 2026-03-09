@@ -1,0 +1,59 @@
+﻿balancing_authority,balancing_authority_name,latitude,longitude,coordinate_source
+AEC,AECI,38.5767,-92.1735,seed_reference
+AVA,Avista Corp,47.6588,-117.4260,seed_reference
+AZPS,Arizona Public Service Co,33.4484,-112.0740,seed_reference
+BANC,Balancing Authority of Northern California,38.5816,-121.4944,seed_reference
+BPAT,Bonneville Power Administration,45.5152,-122.6784,seed_reference
+CISO,California Independent System Operator,38.5816,-121.4944,seed_reference
+CPLE,Duke Energy Progress East,35.7796,-78.6382,seed_reference
+CPLW,Duke Energy Progress West,35.2271,-80.8431,seed_reference
+DEAA,Arlington Valley,33.4484,-112.0740,seed_reference
+DOPD,PUD No.1 of Douglas County,47.4200,-120.3103,seed_reference
+DUK,Duke Energy Carolinas,35.2271,-80.8431,seed_reference
+EPE,El Paso Electric,31.7619,-106.4850,seed_reference
+ERCO,Electric Reliability Council of Texas,30.2672,-97.7431,seed_reference
+FMPP,Florida Municipal Power Pool,28.5383,-81.3792,seed_reference
+FPC,Duke Energy Florida,27.9506,-82.4572,seed_reference
+FPL,Florida Power and Light,25.7617,-80.1918,seed_reference
+GCPD,Grant County PUD,47.1301,-119.2781,seed_reference
+GRID,GridLiance High Plains,39.0119,-98.4842,seed_reference
+GRIF,Griffith Energy,34.0489,-111.0937,seed_reference
+GRMA,Grand River Dam Authority,36.1512,-95.9928,seed_reference
+GVL,Green Mountain,44.2601,-72.5754,seed_reference
+HGMA,Hingham,42.2418,-70.8898,seed_reference
+HST,City of Homestead,25.4687,-80.4776,seed_reference
+IID,Imperial Irrigation District,32.7920,-115.5631,seed_reference
+IPCO,Idaho Power Company,43.6150,-116.2023,seed_reference
+ISNE,ISO New England,42.3601,-71.0589,seed_reference
+JEA,JEA,30.3322,-81.6557,seed_reference
+LDWP,Los Angeles Department of Water and Power,34.0522,-118.2437,seed_reference
+LGEE,LG&E and KU,38.2527,-85.7585,seed_reference
+MISO,Midcontinent ISO,39.7684,-86.1581,seed_reference
+NEVP,NV Energy,36.1699,-115.1398,seed_reference
+NSB,New Smyrna Beach Utilities,29.0258,-80.9270,seed_reference
+NWMT,NorthWestern Energy,45.7833,-108.5007,seed_reference
+NYIS,New York ISO,42.6526,-73.7562,seed_reference
+OVEC,Ohio Valley Electric Corporation,38.4192,-82.4452,seed_reference
+PACE,PacifiCorp East,41.1400,-104.8202,seed_reference
+PACW,PacifiCorp West,42.4386,-123.3284,seed_reference
+PGE,Portland General Electric,45.5152,-122.6784,seed_reference
+PJM,PJM Interconnection,39.9526,-75.1652,seed_reference
+PNM,Public Service Company of New Mexico,35.0844,-106.6504,seed_reference
+PSCO,Public Service Company of Colorado,39.7392,-104.9903,seed_reference
+PSEI,Puget Sound Energy,47.6062,-122.3321,seed_reference
+SC,South Carolina Public Service Authority,33.8361,-81.1637,seed_reference
+SCEG,South Carolina Electric and Gas,34.0007,-81.0348,seed_reference
+SCL,Seattle City Light,47.6062,-122.3321,seed_reference
+SEC,Seminole Electric Cooperative,28.5383,-81.3792,seed_reference
+SEPA,Southeastern Power Administration,35.9606,-83.9207,seed_reference
+SOCO,Southern Company Services,33.7490,-84.3880,seed_reference
+SPA,Southwestern Power Administration,35.4676,-97.5164,seed_reference
+SRP,Salt River Project,33.4484,-112.0740,seed_reference
+SWPP,Southwest Power Pool,31.9686,-99.9018,seed_reference
+TAL,Tallahassee,30.4383,-84.2807,seed_reference
+TEC,Tampa Electric Company,27.9506,-82.4572,seed_reference
+TEPC,Tucson Electric Power,32.2226,-110.9747,seed_reference
+TVA,Tennessee Valley Authority,35.9606,-83.9207,seed_reference
+WACM,Western Area Colorado-Missouri,39.7392,-104.9903,seed_reference
+WALC,Western Area Lower Colorado,33.4484,-112.0740,seed_reference
+WAUW,WAPA Upper Great Plains West,44.0805,-103.2310,seed_reference

@@ -1,0 +1,60 @@
+[pipeline]
+start_date = "2018-01-01"
+end_date = "2025-12-31"
+timezone = "UTC"
+output_dir = "artifacts"
+raw_dir = "raw"
+report_dir = "reports"
+request_timeout_seconds = 60
+max_retries = 4
+backoff_seconds = 1.5
+
+[eia]
+base_url = "https://api.eia.gov"
+api_key_env = "EIA_API_KEY"
+region_data_path = "/v2/electricity/rto/region-data/data/"
+fuel_type_data_path = "/v2/electricity/rto/fuel-type-data/data/"
+page_size = 5000
+
+[nasa]
+base_url = "https://power.larc.nasa.gov/api/temporal/hourly/point"
+community = "RE"
+format = "JSON"
+time_standard = "UTC"
+
+[artifacts]
+gridops_hourly = "gridops_hourly.parquet"
+weather_hourly = "weather_hourly.parquet"
+balancing_authority_dim = "balancing_authority_dim.parquet"
+splits = "splits.parquet"
+data_dictionary = "data_dictionary.md"
+readme_kaggle = "README_kaggle.md"
+qa_report = "qa_report.json"
+
+[splits]
+train_end = "2023-12-31"
+validation_end = "2024-12-31"
+test_end = "2025-12-31"
+
+[eia.region_metric_types]
+demand_mw = "D"
+demand_forecast_mw = "DF"
+net_generation_mw = "NG"
+interchange_mw = "TI"
+
+[eia.fuel_metric_types]
+gen_coal_mw = "COL"
+gen_gas_mw = "NG"
+gen_hydro_mw = "WAT"
+gen_nuclear_mw = "NUC"
+gen_oil_mw = "OIL"
+gen_other_mw = "OTH"
+gen_solar_mw = "SUN"
+gen_wind_mw = "WND"
+
+[nasa.variable_map]
+T2M = "temperature_2m_c"
+RH2M = "relative_humidity_pct"
+WS10M = "wind_speed_10m_ms"
+ALLSKY_SFC_SW_DWN = "surface_solar_irradiance_wm2"
+PRECTOTCORR = "precipitation_mm"

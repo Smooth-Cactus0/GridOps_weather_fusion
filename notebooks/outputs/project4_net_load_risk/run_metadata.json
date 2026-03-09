@@ -1,0 +1,44 @@
+{
+  "project": "project4_net_load_risk",
+  "balancing_authority": "CISO",
+  "train_rows": 43578,
+  "validation_rows": 8519,
+  "test_rows": 8711,
+  "feature_count": 25,
+  "features": [
+    "demand_forecast_mw",
+    "net_generation_mw",
+    "interchange_mw",
+    "gen_wind_mw",
+    "gen_solar_mw",
+    "temperature_2m_c",
+    "relative_humidity_pct",
+    "wind_speed_10m_ms",
+    "surface_solar_irradiance_wm2",
+    "precipitation_mm",
+    "net_load_mw",
+    "net_load_lag_1",
+    "net_load_lag_2",
+    "net_load_lag_3",
+    "net_load_lag_24",
+    "net_load_lag_168",
+    "net_load_roll_mean_24",
+    "net_load_roll_std_24",
+    "hour",
+    "dayofweek",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "risk_thresholds": {
+    "net_load_p90": 26891.0,
+    "ramp_abs_p90": 3310.0,
+    "classification_probability_threshold": 0.6979185689124103
+  },
+  "models": {
+    "regression": "Ridge(alpha=2.0)+StandardScaler",
+    "classification": "LogisticRegression(class_weight=balanced)+StandardScaler"
+  }
+}

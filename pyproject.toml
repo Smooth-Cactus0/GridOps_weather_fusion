@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gridops-weather-fusion"
+version = "0.1.0"
+description = "Pipeline to build GridOps + NASA POWER fused hourly BA dataset"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "CC-BY-4.0 (dataset target; code license can be set separately)" }
+authors = [{ name = "GridOps Weather Fusion" }]
+dependencies = [
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "requests>=2.32.0",
+  "pyarrow>=16.0.0",
+  "python-dateutil>=2.9.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+  "jupyter>=1.0.0",
+  "scikit-learn>=1.5.0"
+]
+
+[project.scripts]
+gridops-weather-fusion = "gridops_weather_fusion.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
